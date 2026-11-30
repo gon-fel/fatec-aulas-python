@@ -19,6 +19,8 @@ Os scripts estão agrupados em pastas pelo número da aula:
 - [Aula 13](./aula13/)
 - [Aula 14](./aula14/)
 - [Aula 15](./aula15/)
+- [Aula 16_prova_segBim](./Aula16_prova_segBim/)
+- [Aula 17](./Aula17/)
 
 ## Como Executar os Scripts
 
