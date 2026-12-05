@@ -1,3 +1,8 @@
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 15: Funcoes com Condicionais e Retorno de Valores
+# ==============================================================================
+
 '''
 ENUNCIADO:
 Você deve desenvolver um sistema de caixa para uma loja de eletrônicos. 

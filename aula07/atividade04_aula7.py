@@ -1,7 +1,7 @@
-# ==========================================
-# Atividade 04 - Aula 07: Conceito de Nota Escolar
-# Descrição: Atribui um conceito conceitual com base em intervalos de notas.
-# ==========================================
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 7: Estruturas Condicionais (if-elif-else)
+# ==============================================================================
 
 print("=" * 30)
 print("Conceito de Nota Escolar")

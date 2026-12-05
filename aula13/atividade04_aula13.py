@@ -1,7 +1,7 @@
-# ==========================================
-# Atividade 04 - Aula 13: Controle do While
-# Descrição: Criar um programa que utilize a estrutura de repetição while para calcular a média de notas de uma turma. O sistema deve exibir um menu textual interativo com duas opções: [1] para "Digitar nota" e [2] para "Finalizar". Se ao menos uma nota tiver sido digitada, o programa calcula e exibe a média aritmética final com duas casas decimais. Caso seja encerrado sem digitar nenhuma nota, exiba uma mensagem indicando que nenhuma nota foi registrada.
-# ==========================================
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 13: Estruturas de Repeticao (while)
+# ==============================================================================
 
 opcao = 0
 soma_notas = 0

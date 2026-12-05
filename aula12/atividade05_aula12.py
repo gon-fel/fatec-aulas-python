@@ -1,7 +1,7 @@
-# ==========================================
-# Atividade 05 - Aula 12: Seno e Coseno usando a biblioteca math.
-# Descrição: Crie um programa que solicite o comprimento da rampa em metros e a sua inclinação em graus. Converta o ângulo para radianos e, usando math.sin(), calcule a altura atingida pela rampa.
-# ==========================================
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 12: Funcoes da Biblioteca math
+# ==============================================================================
 
 import math
 # 1. Entrada dos dados:

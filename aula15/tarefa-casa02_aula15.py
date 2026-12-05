@@ -1,3 +1,8 @@
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 15: Funcoes com Condicionais e Retorno de Valores
+# ==============================================================================
+
 '''
 Você foi contratado para implementar o módulo de faturamento de uma 
 concessionária de energia elétrica. Crie uma função chamada 

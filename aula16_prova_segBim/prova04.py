@@ -1,3 +1,8 @@
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 16: Revisao Integrada - Prova do 2 Bimestre
+# ==============================================================================
+
 '''
 Você está programando o sistema de alerta de colisão de um veículo autônomo. Crie uma função chamada 'avaliar_obstaculo' que receba dois parâmetros numéricos: as coordenadas relativas 'x' e 'y' (em metros) de um objeto detectado à frente do veículo.
 

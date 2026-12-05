@@ -1,7 +1,7 @@
-# ==========================================
-# Atividade 01 - Aula 14: Criando funções
-# Descrição: Você deve criar a sua própria função em Python para comparar dois valores numéricos. Desenvolva uma função chamada 'encontrar_maior' que receba dois números como parâmetros (a e b). Dentro da função, utilize uma estrutura condicional (if-else) para identificar qual dos dois valores é o maior e devolva esse resultado utilizando o comando 'return'. No programa principal, solicite dois números ao usuário, chame a função que você criou passando esses valores como argumentos e exiba o maior número retornado na tela.
-# ==========================================
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 14: Definicao e Chamada de Funcoes
+# ==============================================================================
 
 def encontrar_maior(a, b): 
     if a > b:

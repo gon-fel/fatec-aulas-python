@@ -1,4 +1,8 @@
-# Definição de uma matriz 3x3 representando leituras de sensores em uma grade
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 17: Listas e Manipulacao de Sequencias de Dados
+# ==============================================================================
+
 grade_sensores = [
     [22.5, 23.0, 21.8],
     [24.1, 23.8, 25.0],

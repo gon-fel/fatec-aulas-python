@@ -1,7 +1,7 @@
-# ==========================================
-# Atividade 01 - Aula 13: Controle do While
-# Descrição: Criar um programa que utilize a estrutura de repetição while para contar de 1 a 5.
-# ==========================================
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 13: Estruturas de Repeticao (while)
+# ==============================================================================
 
 contador = 1 # controlador da repetição, com início em 1
 

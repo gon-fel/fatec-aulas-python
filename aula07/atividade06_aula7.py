@@ -1,7 +1,7 @@
-# ==========================================
-# Atividade 06 - Aula 07: Tarifação de Energia e Alerta
-# Descrição: Calcula tarifa e nível de alerta com base no consumo mensal em kWh.
-# ==========================================
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 7: Estruturas Condicionais (if-elif-else)
+# ==============================================================================
 
 print("-" * 30, "\n TARIFAÇÃO DE ENERGIA E NÍVEL DE ALERTA\n", "-" * 30)
 

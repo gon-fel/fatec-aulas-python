@@ -1,3 +1,8 @@
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 17: Listas e Manipulacao de Sequencias de Dados
+# ==============================================================================
+
 '''Proposta: O sistema de gestão financeira de uma microempresa precisa de um módulo para consolidação do fluxo de caixa semanal.
 
 Requisitos Funcionais:

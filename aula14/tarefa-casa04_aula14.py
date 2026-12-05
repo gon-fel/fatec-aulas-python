@@ -1,3 +1,8 @@
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 14: Definicao e Chamada de Funcoes
+# ==============================================================================
+
 numero = int(input("Digite um número: "))
    
 while numero >= 0:

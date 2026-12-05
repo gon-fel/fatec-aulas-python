@@ -1,4 +1,8 @@
-# Definição de matriz quadrada
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 17: Listas e Manipulacao de Sequencias de Dados
+# ==============================================================================
+
 matriz_quadrada = [
     [10, 2,  5],
     [4,  15, 8],

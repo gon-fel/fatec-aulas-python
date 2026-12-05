@@ -1,5 +1,8 @@
-# ==========================================
-# Atividade 04 - Aula 14: Criando funções
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 14: Definicao e Chamada de Funcoes
+# ==============================================================================
+
 ''' Descrição: Você foi contratado para desenvolver o módulo de cálculo de frete de uma transportadora regional. Para organizar o sistema, você deve criar uma função chamada 'calcular_frete' que receba dois parâmetros: o peso da encomenda em quilogramas ('peso_kg') e a distância do transporte em quilômetros ('distancia_km').
 
 Dentro da função, calcule o valor do frete seguindo as regras tarifárias da empresa:

@@ -1,3 +1,8 @@
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 15: Funcoes com Condicionais e Retorno de Valores
+# ==============================================================================
+
 '''
 Você está criando um simulador financeiro para calcular o rendimento de 
 aplicações de renda fixa. Crie uma função chamada 'calcular_rendimento' 

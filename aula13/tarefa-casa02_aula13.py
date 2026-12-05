@@ -1,3 +1,8 @@
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 13: Estruturas de Repeticao (while)
+# ==============================================================================
+
 import math
 # Bloco 1: Entrada de dados
 volume = float(input("Digite o volume do recipiente em m³: "))

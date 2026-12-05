@@ -1,7 +1,8 @@
-# ==========================================
-# Atividade 06 - Aula 12: Seno e Coseno usando a biblioteca math.
-# Descrição: Crie um programa que solicite ao operador o comprimento da escada em metros e o ângulo de inclinação em relação ao chão (em graus). Converta o ângulo para radianos com math.radians() e, utilizando a função math.cos(), calcule a distância horizontal do pé da escada até a parede.
-# ==========================================
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 12: Funcoes da Biblioteca math
+# ==============================================================================
+
 import math
 
 # 1. Entrada dos Dados:

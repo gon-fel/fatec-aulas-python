@@ -1,3 +1,8 @@
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 16: Revisao Integrada - Prova do 2 Bimestre
+# ==============================================================================
+
 '''
 Você deve desenvolver o módulo de cálculo de área de rótulos para uma fábrica de embalagens metálicas cilíndricas.
 

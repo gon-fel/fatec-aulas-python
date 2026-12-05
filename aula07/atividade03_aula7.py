@@ -1,9 +1,8 @@
-# ==========================================
-# Atividade 03 - Aula 07: Cálculo de Alíquota IRPF
-# Descrição: Determina a situação ou alíquota aplicável conforme o salário.
-# ==========================================
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 7: Estruturas Condicionais (if-elif-else)
+# ==============================================================================
 
-# 1. Entrada de Dados
 salario = float(input("Informe o seu salário: R$"))
 
 # 2. Estrutura Condicional para faixas de imposto de renda

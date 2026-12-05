@@ -1,5 +1,8 @@
-# ==========================================
-# Atividade 05 - Aula 14: Criando funções
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 14: Definicao e Chamada de Funcoes
+# ==============================================================================
+
 ''' Você deve desenvolver o módulo de folha de pagamento responsável por calcular o Imposto de Renda Retido na Fonte (IRRF) mensal de um 
 trabalhador no Brasil. Para isso, crie uma função chamada 'calcular_ir' 
 que receba como parâmetro o salário base tributável ('salario').

@@ -1,7 +1,8 @@
-# ==========================================
-# Tarefa Casa 05 - Aula 14: Controle do While + Estrutura condicional
-# Descrição: Elabore um programa para triagem de múltiplos lotes de carga que opere em um menu com while contendo as opções "[1] Processar Lote" e "[2] Finalizar". Ao selecionar a opção 1, solicite a quantidade de caixas daquele lote e use um laço for para ler o peso de cada caixa, classificando e contando individualmente com if-elif-else quantas caixas são leves (peso < 15 kg), médias (15 a 40 kg) ou pesadas (> 40 kg), exibindo o relatório do lote antes de retornar ao menu principal.
-# ==========================================
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 14: Definicao e Chamada de Funcoes
+# ==============================================================================
+
 menu = 0
 total_caixas = 0
 

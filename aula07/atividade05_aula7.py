@@ -1,9 +1,8 @@
-# ==========================================
-# Atividade 05 - Aula 07: Cálculo de Frete e Prazo
-# Descrição: Calcula o valor do frete por faixa de valor de compra e prazo por distância.
-# ==========================================
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 7: Estruturas Condicionais (if-elif-else)
+# ==============================================================================
 
-# 1. Entrada de Dados
 valor_compra = int(input("Valor total da compra: R$"))
 distancia_km = int(input("Informe o Km total: "))
 

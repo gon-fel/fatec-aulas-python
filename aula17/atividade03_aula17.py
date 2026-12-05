@@ -1,4 +1,8 @@
-# Função que calcula a media das notas e retorna a contagem de notas acima da media.
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 17: Listas e Manipulacao de Sequencias de Dados
+# ==============================================================================
+
 def analisar_desempenho(notas):
 
     # Verificação de segurança para evitar divisão por zero em listas vazias

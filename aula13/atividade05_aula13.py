@@ -1,3 +1,8 @@
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 13: Estruturas de Repeticao (while)
+# ==============================================================================
+
 senha = 1234
 senha_digitada = 0
 contador = 1

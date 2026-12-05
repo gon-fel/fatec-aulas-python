@@ -1,8 +1,7 @@
-# ==========================================
-# Tarefa Casa 01 - Aula 14: Controle do While + Estrutura condicional
-# Descrição: Crie um sistema de fechamento de caixa que solicite a você o valor de vendas consecutivas até que o número 0 (sentinela de parada) seja digitado para encerrar o laço while. Durante a execução, utilize if para ignorar valores negativos; ao término, calcule e exiba o total acumulado, a quantidade de vendas válidas e a média das vendas arredondada para 2 casas decimais com a função round().
-# ==========================================
-
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 14: Definicao e Chamada de Funcoes
+# ==============================================================================
 
 soma_vendas = 0
 quantidade_vendas = 0

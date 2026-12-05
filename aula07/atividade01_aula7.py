@@ -1,7 +1,7 @@
-# ==========================================
-# Atividade 01 - Aula 07: Classificação Etária
-# Descrição: Classifica a idade informada pelo usuário.
-# ==========================================
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 7: Estruturas Condicionais (if-elif-else)
+# ==============================================================================
 
 # 1. Entrada de dados
 idade = int(input("Digite a sua idade: "))

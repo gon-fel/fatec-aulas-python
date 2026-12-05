@@ -1,9 +1,8 @@
-# ==========================================
-# Atividade 02 - Aula 07: Tabela Completa de Idades
-# Descrição: Define a faixa etária detalhada com base na idade.
-# ==========================================
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 7: Estruturas Condicionais (if-elif-else)
+# ==============================================================================
 
-# 1. Entrada de Dados
 idade = int(input("Digite sua idade: "))
 
 # 2. Estrutura Condicional em cascata

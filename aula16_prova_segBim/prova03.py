@@ -1,3 +1,8 @@
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 16: Revisao Integrada - Prova do 2 Bimestre
+# ==============================================================================
+
 '''
 Você deve desenvolver um simulador interativo de consumo elétrico residencial. Crie uma função chamada 'calcular_custo_aparelho' que receba três parâmetros: a potência do aparelho em Watts ('potencia_w'),
 as horas de uso diário ('horas_dia') e a quantidade de dias de uso no mês ('dias_mes').

@@ -1,3 +1,8 @@
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 16: Revisao Integrada - Prova do 2 Bimestre
+# ==============================================================================
+
 '''
 Construa um sistema de despacho de cargas de uma transportadora. O sistema exige duas funções personalizadas:
 

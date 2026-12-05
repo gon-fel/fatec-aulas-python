@@ -1,7 +1,7 @@
-# ==========================================
-# Atividade 03 - Aula 13: Controle do While
-# Descrição: Simulação de um sistema bancário com menu de opções
-# ==========================================
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 13: Estruturas de Repeticao (while)
+# ==============================================================================
 
 opcao = ''
 

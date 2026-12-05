@@ -1,3 +1,8 @@
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 15: Funcoes com Condicionais e Retorno de Valores
+# ==============================================================================
+
 '''
 Você deve criar um sistema de avaliação física para uma clínica de 
 nutrição. Desenvolva uma função chamada 'avaliar_imc' que receba dois 

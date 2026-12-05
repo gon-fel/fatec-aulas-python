@@ -1,3 +1,8 @@
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 13: Estruturas de Repeticao (while)
+# ==============================================================================
+
 '''Escreva um programa em Python para simular a autenticação de um sistema bancário:
 Defina uma senha numérica padrão (por exemplo: 1234).
 O seu programa deve solicitar a senha e continuar dentro do laço while enquanto você (ou o usuário) digitar um valor incorreto, emitindo uma mensagem de alerta a cada erro.

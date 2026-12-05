@@ -6,21 +6,23 @@ Repositório dedicado ao armazenamento, versionamento e documentação dos algor
 
 Os scripts estão agrupados em pastas pelo número da aula:
 
-- [Aula 1](./aula01/) — introdução, entrada e saída
-- [Aula 3](./aula03/)
-- [Aula 4](./aula04/)
-- [Aula 5](./aula05/)
-- [Aula 6](./aula06/)
-- [Aula 7](./aula07/)
-- [Aula 9](./aula09/)
-- [Aula 10](./aula10/)
-- [Aula 11](./aula11/)
-- [Aula 12](./aula12/)
-- [Aula 13](./aula13/)
-- [Aula 14](./aula14/)
-- [Aula 15](./aula15/)
-- [Aula 16_prova_segBim](./Aula16_prova_segBim/)
-- [Aula 17](./Aula17/)
+| Aula | Conteúdo Abordado |
+|------|-------------------|
+| [Aula 1](./aula01/) | Entrada e Saída Padrão (I/O) e Variáveis Primitivas |
+| [Aula 3](./aula03/) | Conversão de Tipos (Casting) e Interpolação de Strings (f-strings) |
+| [Aula 4](./aula04/) | Operadores Aritméticos e Cálculos Matemáticos |
+| [Aula 5](./aula05/) | Operadores Aritméticos Avançados e Aplicações Financeiras |
+| [Aula 6](./aula06/) | Operadores Aritméticos e Formatação de Saída |
+| [Aula 7](./aula07/) | Estruturas Condicionais (if-elif-else) |
+| [Aula 9](./aula09/) | Estruturas de Repetição (for) |
+| [Aula 10](./aula10/) | Estruturas de Repetição com for |
+| [Aula 11](./aula11/) | Funções da Biblioteca math |
+| [Aula 12](./aula12/) | Funções da Biblioteca math |
+| [Aula 13](./aula13/) | Estruturas de Repetição (while) |
+| [Aula 14](./aula14/) | Definição e Chamada de Funções |
+| [Aula 15](./aula15/) | Funções com Condicionais e Retorno de Valores |
+| [Aula 16 — Prova 2º Bimestre](./aula16_prova_segBim/) | Revisão Integrada — Prova do 2º Bimestre |
+| [Aula 17](./aula17/) | Listas e Manipulação de Sequências de Dados |
 
 ## Como Executar os Scripts
 

@@ -1,4 +1,8 @@
-# Inicialização de uma lista vazia para armazenar as leituras de temperatura
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 17: Listas e Manipulacao de Sequencias de Dados
+# ==============================================================================
+
 temperaturas = []
 
 # Laço for para capturar 5 leituras de temperatura do usuário

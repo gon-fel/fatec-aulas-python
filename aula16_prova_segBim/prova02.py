@@ -1,3 +1,8 @@
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 16: Revisao Integrada - Prova do 2 Bimestre
+# ==============================================================================
+
 '''
 Você deve implementar o sistema de controle de qualidade de uma linha de montagem de eixos mecânicos. O diâmetro nominal ideal de cada eixo é de 50.0 mm.
 

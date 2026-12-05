@@ -1,3 +1,8 @@
+# ==============================================================================
+# FATEC Taquaritinga - ADS | Lógica de Programação
+# Aula 17: Listas e Manipulacao de Sequencias de Dados
+# ==============================================================================
+
 '''Proposta: A coordenação de um evento necessita de um programa para controlar a ocupação das cadeiras de uma sala VIP organizada em 4 fileiras com 4 assentos cada.
 
 Requisitos Funcionais:
